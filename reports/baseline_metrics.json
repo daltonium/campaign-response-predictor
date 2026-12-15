@@ -1,0 +1,27 @@
+{
+  "AP":{
+    "dummy":0.1065,
+    "logreg":0.1653,
+    "logreg_balanced":0.1568
+  },
+  "ROC_AUC":{
+    "dummy":0.5,
+    "logreg":0.6075,
+    "logreg_balanced":0.5848
+  },
+  "macroF1@thr":{
+    "dummy":0.4719,
+    "logreg":0.4745,
+    "logreg_balanced":0.0968
+  },
+  "Brier":{
+    "dummy":0.0977,
+    "logreg":0.0991,
+    "logreg_balanced":0.5084
+  },
+  "P@10%":{
+    "dummy":0.0875,
+    "logreg":0.2172,
+    "logreg_balanced":0.2058
+  }
+}
